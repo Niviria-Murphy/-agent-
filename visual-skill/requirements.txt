@@ -1,0 +1,14 @@
+# AI Visual Skill 依赖
+# 安装: pip install -r requirements.txt
+
+# 图像处理 (必需)
+pillow>=10.0
+
+# LangChain 核心 (必需)
+langchain>=1.0
+langchain-core>=1.0
+langgraph>=0.2            # Agent 多轮记忆 (MemorySaver checkpointer)
+
+# 模型 provider, 按 VISUAL_SKILL_PROVIDER 二选一 (都装也无妨)
+langchain-anthropic>=1.0   # provider=anthropic
+langchain-openai>=1.0      # provider=openai (含 deepseek/qwen 等兼容网关)
